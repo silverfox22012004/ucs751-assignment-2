@@ -4,4 +4,3 @@
 
 **Roll number** 102303130
 
-[Worked solutions](Assignment-2.docx)
